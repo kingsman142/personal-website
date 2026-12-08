@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inbox OTP Autofill</title><link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAEM0lEQVR4Xu2dXXLUMBCE2RR3IAXHDMcgxyQVThFKoZQyitealmXNSN3fCw+rFdb0p5G9+bt9uYDvT69vF0xLz8vz4613EbpMqMB96CHEKQEUfAzOiNAkgIKPSYsIkAAKfg4QER6sS1L484BkZRIAmVDEwJpZVQDrRCIeluwOBbBMIGJTy/CuALU3ink4ynJXAIW/Hvcy/SSAwl+XvWyrN4Fibf4TQLt/fcqM1QHI+RBAu5+HbdbqAOS8C6Ddz0fOXB2AHAlAjgQg56bznxt1AHIkADkSgBwJQI4EIEcCkCMByJEA5EgAciQAORKAHAlAjgQgRwKQIwHIkQDkfPVY/+9f3zz+2/D8+Pln+DW6dACPhUbHqybu3xLG3g28gs+4dIAt3gXwJMLa3QVIRCjEaKKs+VIBkPaeChKlKFeCrhOpYQuXCpBAF7CyBOja0Nq1MOQxMC/EWoA8bkQBRmFde8umOcPlHWALGihStKhEa/klQwVosRstYCRQgdEN0oMhR0AJeiTkJwWPArUwQ/CZ4R1g9SNhpvATrgLkIwHZ2ZGPhNnCDyFABpEgHwlRQKVMa0XXexXuHaA8EpDCoIW/ghl3/ZZQAszWDZDwI+368ALkewMEJIyzoJ0H6WqjCdkBtp0AKR4aTAuoaMj1exBagEhHAipX1JZfMoUA+UhAdhMa2BGr7fop7gHugUiQQMMrQd+PXp83Lh8FnyUVGQmm5auLyPy5Q83INEdAScsZaw3VOq71HiUS0wrQWvxauLXXt7RIGI0pj4C9boCc93tHAhL8zC2/ZPoOUO5IhBw6a/iJJTrAngTWUK3jVtr1W5bqAGe6QY3ZHu+sLCtAzx27avhLHgFnbxCv7CIRWboDnAlz5V1PcQ+wx95zexn0Cs/2CDQdYK8b5PDLf5mgFGDvBpGl5ZfQCiD+IQHIkQDkSAByJAA5EoAcCUCOBCBHApAjAciRAORIAHIkADkSgBwJQI4EIEcCkCMByJEA5EgAciQAOe5/NEr4og5AjgQgRwKQIwHIkQDkSAByJAA5U/ySqL2f3EV+udMevefsPd8oQn8QZPmRbVSE3nP2nm80YY8AS2ET1nHIWOucvcd5EFIAa2EzlvGWMVtq42uvl6DjRxFSADGOcAK07pSj9/Wes/d8njy8PD/ePC9A+JGyD9cBxFgkADkSgJx3ASLdB6Af7GSO3td7zt7zeZAzVwcg50OAmbuAZUdaxmypja+9XoKOv5Jt1mE7gLVg1nEJ61ivcR58+gzg+9Prm8eFHHHFV9p6z9l7vqsoO/0UAoh+lAJ8OgIi3QuIvuxlu3sPIAnW416md28CJcE6HGV5+BQgCeanluGhAInaBCIuluyqAkiCObGEnzAJIAnmwhp+oumbQSJ+WCTajusmATISIQbIji85JYBE8OVM8JkuApSoM1xDj8BL/gJX47Mx4z5zGgAAAABJRU5ErkJggg=="><style>
+  body{margin:0;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:#1f1f1f;background:#f8f9fb}
+  main{max-width:720px;margin:0 auto;padding:48px 24px 64px}
+  header{display:flex;align-items:center;gap:14px;margin-bottom:24px}
+  header img{width:56px;height:56px}
+  h1{font-size:28px;margin:0}
+  h2{font-size:19px;margin:32px 0 8px}
+  .sub{color:#5f6368;margin:0}
+  a{color:#1a73e8}
+  .card{background:#fff;border:1px solid #e3e6ea;border-radius:12px;padding:20px 24px;margin:20px 0}
+  .btn{display:inline-block;background:#1a73e8;color:#fff;text-decoration:none;font-weight:600;padding:10px 18px;border-radius:8px}
+  footer{color:#5f6368;font-size:14px;margin-top:40px;border-top:1px solid #e3e6ea;padding-top:16px}
+  li{margin:4px 0}
+</style></head><body><main>
+<header><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAEM0lEQVR4Xu2dXXLUMBCE2RR3IAXHDMcgxyQVThFKoZQyitealmXNSN3fCw+rFdb0p5G9+bt9uYDvT69vF0xLz8vz4613EbpMqMB96CHEKQEUfAzOiNAkgIKPSYsIkAAKfg4QER6sS1L484BkZRIAmVDEwJpZVQDrRCIeluwOBbBMIGJTy/CuALU3ink4ynJXAIW/Hvcy/SSAwl+XvWyrN4Fibf4TQLt/fcqM1QHI+RBAu5+HbdbqAOS8C6Ddz0fOXB2AHAlAjgQg56bznxt1AHIkADkSgBwJQI4EIEcCkCMByJEA5EgAciQAORKAHAlAjgQgRwKQIwHIkQDkfPVY/+9f3zz+2/D8+Pln+DW6dACPhUbHqybu3xLG3g28gs+4dIAt3gXwJMLa3QVIRCjEaKKs+VIBkPaeChKlKFeCrhOpYQuXCpBAF7CyBOja0Nq1MOQxMC/EWoA8bkQBRmFde8umOcPlHWALGihStKhEa/klQwVosRstYCRQgdEN0oMhR0AJeiTkJwWPArUwQ/CZ4R1g9SNhpvATrgLkIwHZ2ZGPhNnCDyFABpEgHwlRQKVMa0XXexXuHaA8EpDCoIW/ghl3/ZZQAszWDZDwI+368ALkewMEJIyzoJ0H6WqjCdkBtp0AKR4aTAuoaMj1exBagEhHAipX1JZfMoUA+UhAdhMa2BGr7fop7gHugUiQQMMrQd+PXp83Lh8FnyUVGQmm5auLyPy5Q83INEdAScsZaw3VOq71HiUS0wrQWvxauLXXt7RIGI0pj4C9boCc93tHAhL8zC2/ZPoOUO5IhBw6a/iJJTrAngTWUK3jVtr1W5bqAGe6QY3ZHu+sLCtAzx27avhLHgFnbxCv7CIRWboDnAlz5V1PcQ+wx95zexn0Cs/2CDQdYK8b5PDLf5mgFGDvBpGl5ZfQCiD+IQHIkQDkSAByJAA5EoAcCUCOBCBHApAjAciRAORIAHIkADkSgBwJQI4EIEcCkCMByJEA5EgAciQAOe5/NEr4og5AjgQgRwKQIwHIkQDkSAByJAA5U/ySqL2f3EV+udMevefsPd8oQn8QZPmRbVSE3nP2nm80YY8AS2ET1nHIWOucvcd5EFIAa2EzlvGWMVtq42uvl6DjRxFSADGOcAK07pSj9/Wes/d8njy8PD/ePC9A+JGyD9cBxFgkADkSgJx3ASLdB6Af7GSO3td7zt7zeZAzVwcg50OAmbuAZUdaxmypja+9XoKOv5Jt1mE7gLVg1nEJ61ivcR58+gzg+9Prm8eFHHHFV9p6z9l7vqsoO/0UAoh+lAJ8OgIi3QuIvuxlu3sPIAnW416md28CJcE6HGV5+BQgCeanluGhAInaBCIuluyqAkiCObGEnzAJIAnmwhp+oumbQSJ+WCTajusmATISIQbIji85JYBE8OVM8JkuApSoM1xDj8BL/gJX47Mx4z5zGgAAAABJRU5ErkJggg==" alt=""><div><h1>Inbox OTP Autofill</h1><p class="sub">Chrome extension</p></div></header>
+
+<p>Inbox OTP Autofill finds one-time sign-in codes in your Gmail and fills them into the website you're signing in to, so you never have to switch to your inbox to copy a code.</p>
+<p><a class="btn" id="store" href="https://chromewebstore.google.com/">Get it on the Chrome Web Store</a></p>
+
+<h2>How it works</h2>
+<ol>
+<li>You connect your Gmail account once with Google's own sign-in.</li>
+<li>When a website shows a verification-code box, the extension checks your recent Gmail messages for a new code.</li>
+<li>If the email's sender matches the website, the code is filled in automatically. If it doesn't match, you see a suggestion naming the sender and choose whether to fill it.</li>
+</ol>
+
+<h2>Features</h2>
+<ul>
+<li>Works with single code boxes and the 4–8 separate digit boxes many sites use.</li>
+<li>Toolbar popup lists your latest codes with Copy and Fill buttons.</li>
+<li>Keyboard shortcut (Alt+Shift+O) fills the latest code.</li>
+<li>Settings for auto-fill behavior, how far back to look (5–30 minutes) and sites to turn it off on.</li>
+</ul>
+
+<h2>Your data</h2>
+<div class="card">
+<p>The extension has read-only access to Gmail and only looks at messages from the last few minutes that look like sign-in codes. Everything happens inside your browser. Your email is never sent to or stored on any server run by the developer, and nothing is sold or shared. Read the full <a href="inbox-otp-autofill-privacy-policy.html">privacy policy</a>.</p>
+</div>
+<footer>Inbox OTP Autofill is built by James Hahn. Contact: <a href="mailto:james.rich.hahn@gmail.com">james.rich.hahn@gmail.com</a> · <a href="inbox-otp-autofill.html">Home</a> · <a href="inbox-otp-autofill-privacy-policy.html">Privacy policy</a></footer>
+</main></body></html>
