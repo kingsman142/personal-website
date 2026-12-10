@@ -1,0 +1,11 @@
+{
+  "name": "James Hahn",
+  "short_name": "James Hahn",
+  "icons": [
+    { "src": "/android-chrome-192x192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/android-chrome-512x512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "theme_color": "#7A1A24",
+  "background_color": "#F8F2E6",
+  "display": "standalone"
+}
